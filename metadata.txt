@@ -1,0 +1,20 @@
+[general]
+name=Cloud Repair QA
+qgisMinimumVersion=3.28.0
+qgisMaximumVersion=3.99.0
+description=Audits multiple cloud-removal results and assigns per-pixel keep, accept, review, or reject decisions.
+about=Cloud Repair QA is a model-agnostic post-processing quality-assurance plugin. It compares outputs from different cloud-removal tools against the original image, optional candidate uncertainty layers, and optional temporal references. It does not generate cloud-free imagery or include model weights. Outputs include an action map, selected-candidate map, risk map, and JSON audit report. Requires only QGIS Python, GDAL, and NumPy bundled with QGIS.
+version=0.1.0
+author=赖瑛琪
+email=261406009@gnnu.edu.cn
+tracker=https://github.com/lyq-Prog/cloud_repair_qa/issues
+repository=https://github.com/lyq-Prog/cloud_repair_qa
+homepage=https://github.com/lyq-Prog/cloud_repair_qa#readme
+category=Raster
+icon=icons/icon.svg
+experimental=False
+deprecated=False
+tags=cloud-removal,quality-assurance,uncertainty,raster,processing
+hasProcessingProvider=yes
+changelog=0.1.0 - Initial release with candidate comparison, per-pixel acceptance, review/reject decisions, risk and audit outputs.
+
